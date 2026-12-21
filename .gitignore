@@ -1,0 +1,16 @@
+# Publica só o robô: tudo é ignorado, menos o que está liberado abaixo
+/*
+!/.gitignore
+!/.github/
+!/README.md
+!/scripts/
+/scripts/*
+!/scripts/postar_ig.py
+!/scripts/relogio.py
+!/postagem/
+/postagem/*
+!/postagem/nuvem.json
+!/postagem/postados.json
+!/postagem/log.txt
+.env
+.env.*
