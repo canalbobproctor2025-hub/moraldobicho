@@ -320,7 +320,7 @@ def nuvem():
     print("Pronto. Agora: git add -A && git commit -m 'fila' && git push")
 
 
-HORARIOS = os.environ.get("HORARIOS", "12:00,20:00").split(",")  # Brasília (TZ do workflow)
+HORARIOS = os.environ.get("HORARIOS", "08:00,11:30,14:00,18:00,21:00").split(",")  # Brasília (TZ do workflow)
 
 
 def agendado():

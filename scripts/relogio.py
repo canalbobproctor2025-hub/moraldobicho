@@ -1,7 +1,7 @@
 """Relógio da postagem na nuvem (GitHub Actions, repositório público = minutos grátis).
 
 O agendamento do GitHub atrasa horas ou pula disparos. Este script fica acordado dentro de uma
-execução do Actions e posta na hora exata (variável HORARIOS, padrão 12h e 20h de Brasília):
+execução do Actions e posta na hora exata (variável HORARIOS, padrão 8h, 11h30, 14h, 18h e 21h de Brasília):
   1. ao começar, roda `postar_ig.py agendado` (recupera algum horário perdido);
   2. dorme até o próximo horário e roda `agendado` de novo, salvando o registro no repositório
      (se estiver atrasado, confere de novo a cada 15 min até recuperar);
